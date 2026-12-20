@@ -2,7 +2,7 @@
 
 GitHub Pages에 그대로 올리는 정적 사이트입니다. 빌드 과정이 없습니다.
 
-주소: https://ronsipinoa.github.io/snu-buddha/
+주소: https://snubuddha.github.io/
 
 ## 파일
 
@@ -15,13 +15,13 @@ GitHub Pages에 그대로 올리는 정적 사이트입니다. 빌드 과정이 
 
 ## 올라가 있는 곳
 
-`RoNSipinoa/RoNSipinoa.github.io` 저장소의 `snu-buddha/` 폴더에 들어 있습니다.
+`snubuddha/snubuddha.github.io` 저장소에 들어 있습니다.
 이 폴더 안의 파일을 고쳐서 push하면 1–2분 뒤 사이트에 반영됩니다.
 
 ## 올린 뒤 손볼 곳
 
 - **공유 미리보기 이미지**: 카카오톡 등은 절대 주소만 읽습니다. `index.html`의 `og:url`, `og:image` 값은
-  지금 `https://ronsipinoa.github.io/snu-buddha/` 기준으로 적혀 있습니다. 폴더 이름이나 계정을 바꾸면 같이 고칩니다.
+  지금 `https://snubuddha.github.io/` 기준으로 적혀 있습니다. 폴더 이름이나 계정을 바꾸면 같이 고칩니다.
 - **가입 링크**: 인스타그램 프로필에 걸린 `bit.ly/3DE9Znk` 를 그대로 썼습니다. 바뀌면 `index.html`에서 두 군데를 고칩니다.
 - **기록 추가**: `index.html`의 `<li class="event" …>` 한 줄이 행사 하나입니다. `data-kind`는
   `beophoe`(법회) · `temple`(템플스테이) · `union`(연합) · `visit`(견학·순례) · `event`(행사·나눔) 가운데 하나입니다.
